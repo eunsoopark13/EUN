@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>스터디 플래너</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">Today Study</p>
+        <h1>스터디 플래너</h1>
+        <p class="date" id="todayDate"></p>
+      </div>
+      <div class="progress-box" aria-label="오늘의 학습 진행률">
+        <span id="progressText">0%</span>
+        <small>완료율</small>
+      </div>
+    </section>
+
+    <section class="panel">
+      <form id="studyForm" class="study-form">
+        <label>
+          과목
+          <input id="subjectInput" type="text" placeholder="예: 영어" required>
+        </label>
+        <label>
+          할 일
+          <input id="taskInput" type="text" placeholder="예: 단어 30개 외우기" required>
+        </label>
+        <label>
+          시간
+          <input id="timeInput" type="time" required>
+        </label>
+        <button type="submit">추가</button>
+      </form>
+    </section>
+
+    <section class="summary">
+      <div>
+        <strong id="totalCount">0</strong>
+        <span>전체 계획</span>
+      </div>
+      <div>
+        <strong id="doneCount">0</strong>
+        <span>완료</span>
+      </div>
+      <div>
+        <strong id="leftCount">0</strong>
+        <span>남은 계획</span>
+      </div>
+    </section>
+
+    <section class="tasks" aria-label="스터디 계획 목록">
+      <div class="section-title">
+        <h2>오늘의 계획</h2>
+        <button id="clearDoneButton" type="button">완료 항목 정리</button>
+      </div>
+      <ul id="taskList"></ul>
+      <p id="emptyMessage" class="empty">아직 계획이 없어요. 첫 공부 계획을 추가해 보세요.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
